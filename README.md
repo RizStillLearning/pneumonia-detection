@@ -34,7 +34,7 @@ Grad-CAM lebih baik daripada Prior pada Pointing Game dan Energy Ratio (p < 0,00
 Proyek ini diuji dengan Python 3.12. Aplikasi bisa berjalan tanpa GPU.
 
 ```
-git clone <alamat repository>
+git clone https://github.com/RizStillLearning/pneumonia-detection.git
 cd pneumonia-detection
 python -m venv venv
 venv\Scripts\activate
