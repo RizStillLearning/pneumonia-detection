@@ -1,0 +1,19 @@
+[server]
+# Aplikasi hanya bisa dibuka dari komputer ini
+address = "localhost"
+maxUploadSize = 50
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1F6F8B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF3F5"
+textColor = "#16262E"
+baseRadius = "small"
+
+[client]
+toolbarMode = "minimal"

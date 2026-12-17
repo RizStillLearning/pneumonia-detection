@@ -1,0 +1,23 @@
+seed: 42
+output_dir: outputs
+
+data:
+  # Jika kosong, dataset diunduh otomatis dengan kagglehub
+  raw_dir:
+  # Folder citra PNG hasil konversi dari DICOM
+  png_dir: ~/rsna_png
+  img_size: 512
+  num_workers: 2
+
+training:
+  batch_size: 16
+  epochs: 15
+  patience: 4
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  use_pos_weight: true
+
+evaluation:
+  # Threshold dipilih supaya Recall validation minimal sebesar ini
+  target_recall: 0.90
+  n_bootstrap: 1000

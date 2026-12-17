@@ -1,0 +1,6 @@
+metrik,pembanding,uji,median_selisih,p_value
+energy,Prior,Wilcoxon,0.07887685298919678,9.678207973705782e-41
+energy,Grad-CAM++,Wilcoxon,-0.007598511874675751,3.237021246604854e-07
+iou,Prior,Wilcoxon,-0.009271880804300608,0.36029466570420965
+iou,Grad-CAM++,Wilcoxon,0.0,0.7436791171932934
+pointing,Prior,McNemar,,2.0222511567921033e-26

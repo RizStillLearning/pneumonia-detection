@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Dataset diunduh langsung dari Kaggle
+data/raw/*
+data/processed/*
+data/contoh/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Hasil per pasien, bisa dibuat ulang dengan src/evaluate.py
+prediksi_test.csv
+skor_gradcam.csv
+
+# File training yang besar dan tidak dipakai aplikasi
+checkpoint.pt
+
+# Hasil uji cepat dan hasil lokal dari notebook
+outputs_quick_test/
+outputs_tanpa_pos_weight_quick_test/
+hasil/
+hasil_*/
+arsip/
+
+# Token dan pengaturan pribadi
+kaggle.json
+.env
+.streamlit/secrets.toml
+.vscode/
+.github/modernize/
+.DS_Store
+Thumbs.db
